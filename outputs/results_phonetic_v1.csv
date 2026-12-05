@@ -1,0 +1,14 @@
+model,norm,benchmark,layer,rho,n_pairs,tag
+phonetic,,EN-MC-30,-1,-12.543933682553687,19,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-MEN-TR-3k,-1,5.763110793506191,1851,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-MTurk-287,-1,-16.675746206443595,136,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-MTurk-771,-1,-2.3196144297551617,501,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-RG-65,-1,-10.817009874485246,38,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-RW-STANFORD,-1,24.690757031943853,174,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-SIMLEX-999,-1,7.9019408248472045,793,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-SimVerb-3500,-1,0.7202846460440875,2219,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-VERB-143,-1,16.1991707620545,117,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-WS-353-ALL,-1,-9.803817434644868,213,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-WS-353-REL,-1,-3.662969487131941,157,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-WS-353-SIM,-1,-13.657652706745665,123,mc5_hubert-cmu-glove-w2v
+phonetic,,EN-YP-130,-1,8.334663814829106,76,mc5_hubert-cmu-glove-w2v

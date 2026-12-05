@@ -1,0 +1,40 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large model outputs (GBs; regenerate with the extract / train scripts)
+models/
+*.pt
+*.npy
+*.kv
+
+# Raw data (download separately; see README)
+data/librispeech/
+data/alignments/
+data/w2v_corpus_960h.txt
+
+# Non-code project material (report, slides, notes, papers)
+Papers/
+report/
+Presentation/
+PROJECT_NOTES.md
+*.pdf
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
