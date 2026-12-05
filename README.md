@@ -1,6 +1,6 @@
 # Do Speech Transformers Learn What Words Mean?
 
-Code for a CSCI 5230 term project that evaluates semantic word representations in two frozen speech encoders, HuBERT Base and the Whisper Small encoder. One vector per word is taken from every layer and compared with human word similarity ratings on 12 benchmarks.
+Code for a CSCI 5230 term project that evaluates semantic word representations in two frozen speech encoders, HuBERT Base and the Whisper Small encoder. One vector per word is taken from every layer and compared with human word similarity ratings on 13 benchmarks.
 
 ## Method in brief
 
